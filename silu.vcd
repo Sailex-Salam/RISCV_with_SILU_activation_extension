@@ -1,0 +1,682 @@
+$date
+	Sun Jun 28 19:46:40 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module Top_module_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module uut $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 # mux_before_out [31:0] $end
+$var wire 32 $ mux_after_out [31:0] $end
+$var wire 1 % Zero_top $end
+$var wire 1 & ResultSrc_top $end
+$var wire 1 ' RegWrite_top $end
+$var wire 32 ( RD_top [31:0] $end
+$var wire 32 ) RD2_top [31:0] $end
+$var wire 32 * RD1_top [31:0] $end
+$var wire 32 + PC_wire [31:0] $end
+$var wire 32 , PCPlus4_wire [31:0] $end
+$var wire 1 - MemWrite_top $end
+$var wire 32 . Instr_wire [31:0] $end
+$var wire 2 / ImmSrc_top [1:0] $end
+$var wire 32 0 ImmExt_top [31:0] $end
+$var wire 1 1 ALUSrc_top $end
+$var wire 32 2 ALUResult_top [31:0] $end
+$var wire 3 3 ALUControl_top [2:0] $end
+$scope module ALU_top $end
+$var wire 1 4 Zero_ALU1 $end
+$var wire 32 5 B [31:0] $end
+$var wire 3 6 ALUControl [2:0] $end
+$var wire 32 7 ALU2_Result [31:0] $end
+$var wire 32 8 ALU1_Result [31:0] $end
+$var wire 32 9 A [31:0] $end
+$var reg 32 : ALUResult [31:0] $end
+$var reg 1 % Zero $end
+$scope module ALU1 $end
+$var wire 32 ; ALUResult [31:0] $end
+$var wire 32 < a_and_b [31:0] $end
+$var wire 32 = a_or_b [31:0] $end
+$var wire 32 > not_b [31:0] $end
+$var wire 32 ? mux_out2 [31:0] $end
+$var wire 32 @ mux_out1 [31:0] $end
+$var wire 1 A cout $end
+$var wire 1 4 Zero $end
+$var wire 32 B Sum [31:0] $end
+$var wire 32 C B [31:0] $end
+$var wire 3 D ALUControl [2:0] $end
+$var wire 32 E A [31:0] $end
+$upscope $end
+$scope module ALU2 $end
+$var wire 32 F x [31:0] $end
+$var wire 3 G ALUControl [2:0] $end
+$var reg 32 H ALUResult [31:0] $end
+$var reg 32 I c [31:0] $end
+$var reg 32 J m [31:0] $end
+$var reg 64 K mult [63:0] $end
+$upscope $end
+$upscope $end
+$scope module Control_Unit_top $end
+$var wire 1 % Zero $end
+$var wire 3 L func3 [2:0] $end
+$var wire 7 M func7 [6:0] $end
+$var wire 7 N opcode [6:0] $end
+$var wire 1 & ResultSrc $end
+$var wire 1 ' RegWrite $end
+$var wire 1 O PCSrc $end
+$var wire 1 - MemWrite $end
+$var wire 2 P ImmSrc [1:0] $end
+$var wire 2 Q ALUop [1:0] $end
+$var wire 1 1 ALUSrc $end
+$var wire 3 R ALUControl [2:0] $end
+$scope module alu_decoder $end
+$var wire 3 S func3 [2:0] $end
+$var wire 7 T func7 [6:0] $end
+$var wire 7 U opcode [6:0] $end
+$var wire 2 V concatenation [1:0] $end
+$var wire 2 W ALUop [1:0] $end
+$var wire 3 X ALUControl [2:0] $end
+$upscope $end
+$scope module main_decoder $end
+$var wire 1 O PCSrc $end
+$var wire 1 % Zero $end
+$var wire 7 Y opcode [6:0] $end
+$var wire 1 & ResultSrc $end
+$var wire 1 ' RegWrite $end
+$var wire 1 - MemWrite $end
+$var wire 2 Z ImmSrc [1:0] $end
+$var wire 1 [ Branch $end
+$var wire 2 \ ALUop [1:0] $end
+$var wire 1 1 ALUSrc $end
+$upscope $end
+$upscope $end
+$scope module Data_memory_top $end
+$var wire 32 ] A [31:0] $end
+$var wire 1 - WE $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 ^ WD [31:0] $end
+$var wire 32 _ RD [31:0] $end
+$upscope $end
+$scope module Extend_top $end
+$var wire 1 ` ImmSrc $end
+$var wire 32 a In [31:0] $end
+$var wire 32 b ImmExt [31:0] $end
+$upscope $end
+$scope module Instruction_memory_top $end
+$var wire 1 " rst $end
+$var wire 32 c RD [31:0] $end
+$var wire 32 d A [31:0] $end
+$upscope $end
+$scope module PC_Adder_top $end
+$var wire 32 e b [31:0] $end
+$var wire 32 f c [31:0] $end
+$var wire 32 g a [31:0] $end
+$upscope $end
+$scope module PC_top $end
+$var wire 32 h PC_Next [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var reg 32 i PC [31:0] $end
+$upscope $end
+$scope module Register_File_top $end
+$var wire 5 j A1 [4:0] $end
+$var wire 5 k A2 [4:0] $end
+$var wire 5 l A3 [4:0] $end
+$var wire 1 ' WE3 $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 32 m WD3 [31:0] $end
+$var wire 32 n RD2 [31:0] $end
+$var wire 32 o RD1 [31:0] $end
+$upscope $end
+$scope module mux_after_ALU $end
+$var wire 32 p a [31:0] $end
+$var wire 32 q b [31:0] $end
+$var wire 1 & sel $end
+$var wire 32 r c [31:0] $end
+$upscope $end
+$scope module mux_before_ALU $end
+$var wire 32 s a [31:0] $end
+$var wire 32 t b [31:0] $end
+$var wire 1 1 sel $end
+$var wire 32 u c [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 u
+b0 t
+b0 s
+b0 r
+b0 q
+b0 p
+b0 o
+b0 n
+b0 m
+b0 l
+b0 k
+b0 j
+bx i
+bx h
+bx g
+bx f
+b100 e
+bx d
+b0 c
+b0 b
+b0 a
+0`
+b0 _
+b0 ^
+b0 ]
+b0 \
+0[
+b0 Z
+b0 Y
+b0 X
+b0 W
+b0 V
+b0 U
+b0 T
+b0 S
+b0 R
+b0 Q
+b0 P
+0O
+b0 N
+b0 M
+b0 L
+b0 K
+b111110000000000 J
+b0 I
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+0A
+b0 @
+b0 ?
+b11111111111111111111111111111111 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 9
+b0 8
+b0 7
+b0 6
+b0 5
+14
+b0 3
+b0 2
+01
+b0 0
+b0 /
+b0 .
+0-
+bx ,
+bx +
+b0 *
+b0 )
+b0 (
+0'
+0&
+1%
+b0 $
+b0 #
+1"
+0!
+$end
+#5000
+b100 ,
+b100 f
+b100 h
+b0 +
+b0 d
+b0 g
+b0 i
+1!
+#6000
+1'
+0%
+b0 (
+b0 _
+b0 q
+b100 $
+b100 m
+b100 r
+11
+04
+b100 2
+b100 :
+b100 ]
+b100 p
+b100 0
+b100 b
+b100 t
+b100 8
+b100 ;
+b100 ?
+b100 @
+b11111111111111111111111111111011 >
+b10011 N
+b10011 U
+b10011 Y
+b101 l
+b100 k
+b1 j
+b100 B
+0A
+b100 =
+b0 <
+b0 7
+b0 H
+b0 K
+b0 I
+b111110000000000 J
+b100 #
+b100 5
+b100 C
+b100 u
+b10000001000001010010011 .
+b10000001000001010010011 a
+b10000001000001010010011 c
+b0 *
+b0 9
+b0 E
+b0 F
+b0 o
+bx )
+bx ^
+bx n
+bx s
+0"
+#10000
+0!
+#15000
+b111 $
+b111 m
+b111 r
+b111 2
+b111 :
+b111 ]
+b111 p
+b111 8
+b111 ;
+b111 ?
+b111 B
+b111 @
+b111 =
+b11111111111111111111111111111000 >
+b111 #
+b111 5
+b111 C
+b111 u
+b111 0
+b111 b
+b111 t
+b0 )
+b0 ^
+b0 n
+b0 s
+b110 l
+b111 k
+b11 j
+b11100011000001100010011 .
+b11100011000001100010011 a
+b11100011000001100010011 c
+b1000 ,
+b1000 f
+b1000 h
+b100 +
+b100 d
+b100 g
+b100 i
+1!
+#20000
+0!
+#25000
+bx (
+bx _
+bx q
+b1011 $
+b1011 m
+b1011 r
+b1011 2
+b1011 :
+b1011 ]
+b1011 p
+b111 @
+b111 =
+b11111111111111111111111111111000 >
+1'
+b1011 8
+b1011 ;
+b1011 ?
+b111 #
+b111 5
+b111 C
+b111 u
+01
+b1011 B
+b100 <
+b1 7
+b1 H
+b11111000000000000 K
+b110 0
+b110 b
+b110 t
+b10 V
+b10 Q
+b10 W
+b10 \
+b111 )
+b111 ^
+b111 n
+b111 s
+b100 *
+b100 9
+b100 E
+b100 F
+b100 o
+b110011 N
+b110011 U
+b110011 Y
+b10 l
+b110 k
+b101 j
+b11000101000000100110011 .
+b11000101000000100110011 a
+b11000101000000100110011 c
+b1100 ,
+b1100 f
+b1100 h
+b1000 +
+b1000 d
+b1000 g
+b1000 i
+1!
+#30000
+0!
+#35000
+b0 (
+b0 _
+b0 q
+b1000 $
+b1000 m
+b1000 r
+b1000 2
+b1000 :
+b1000 ]
+b1000 p
+b1000 8
+b1000 ;
+b1000 ?
+0'
+b1000 B
+11
+b100 @
+b100 =
+b100 <
+b11111111111111111111111111111011 >
+1`
+b100 #
+b100 5
+b100 C
+b100 u
+b100 0
+b100 b
+b100 t
+1-
+b0 Q
+b0 W
+b0 \
+b1 /
+b1 P
+b1 Z
+b1011 )
+b1011 ^
+b1011 n
+b1011 s
+b10 L
+b10 S
+b100011 N
+b100011 U
+b100011 Y
+b100 l
+b10 k
+b1000101010001000100011 .
+b1000101010001000100011 a
+b1000101010001000100011 c
+b10000 ,
+b10000 f
+b10000 h
+b1100 +
+b1100 d
+b1100 g
+b1100 i
+1!
+#40000
+0!
+#45000
+1'
+b1000 2
+b1000 :
+b1000 ]
+b1000 p
+b1 @
+b1 <
+b11111111111111111111111111111110 >
+b1011 $
+b1011 m
+b1011 r
+b1000 8
+b1000 ;
+b1000 ?
+b1 #
+b1 5
+b1 C
+b1 u
+0`
+b1000 B
+b111 =
+b11 7
+b11 H
+b110110010000000000 K
+b1 0
+b1 b
+b1 t
+b0 V
+0-
+1&
+b0 /
+b0 P
+b0 Z
+b0 )
+b0 ^
+b0 n
+b0 s
+b111 *
+b111 9
+b111 E
+b111 F
+b111 o
+b11 L
+b11 S
+b11 N
+b11 U
+b11 Y
+b111 l
+b1 k
+b110 j
+b100110011001110000011 .
+b100110011001110000011 a
+b100110011001110000011 c
+b1011 (
+b1011 _
+b1011 q
+b10100 ,
+b10100 f
+b10100 h
+b10000 +
+b10000 d
+b10000 g
+b10000 i
+1!
+#50000
+0!
+#55000
+xO
+x%
+bx (
+bx _
+bx q
+x'
+x4
+bx 2
+bx :
+bx ]
+bx p
+bx @
+bx >
+x1
+bx $
+bx m
+bx r
+bx 3
+bx 6
+bx D
+bx G
+bx R
+bx X
+bx 8
+bx ;
+bx ?
+bx #
+bx 5
+bx C
+bx u
+x`
+bx B
+xA
+bx =
+bx <
+bx 7
+bx H
+bx K
+b11111111111111111011010100000000 I
+b10000110000000000 J
+bx 0
+bx b
+bx t
+bx V
+x-
+x&
+x[
+bx Q
+bx W
+bx \
+bx /
+bx P
+bx Z
+bx )
+bx ^
+bx n
+bx s
+bx *
+bx 9
+bx E
+bx F
+bx o
+bx M
+bx T
+bx L
+bx S
+bx N
+bx U
+bx Y
+bx l
+bx k
+bx j
+bx .
+bx a
+bx c
+b11000 ,
+b11000 f
+b11000 h
+b10100 +
+b10100 d
+b10100 g
+b10100 i
+1!
+#60000
+0!
+#65000
+b11100 ,
+b11100 f
+b11100 h
+b11000 +
+b11000 d
+b11000 g
+b11000 i
+1!
+#70000
+0!
+#75000
+b100000 ,
+b100000 f
+b100000 h
+b11100 +
+b11100 d
+b11100 g
+b11100 i
+1!
+#80000
+0!
+#85000
+b100100 ,
+b100100 f
+b100100 h
+b100000 +
+b100000 d
+b100000 g
+b100000 i
+1!
+#90000
+0!
+#95000
+b101000 ,
+b101000 f
+b101000 h
+b100100 +
+b100100 d
+b100100 g
+b100100 i
+1!
+#100000
+0!
+#105000
+b101100 ,
+b101100 f
+b101100 h
+b101000 +
+b101000 d
+b101000 g
+b101000 i
+1!
+#106000
